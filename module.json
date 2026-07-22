@@ -1,0 +1,41 @@
+{
+  "id": "flappyruk",
+  "title": "FlappyRuk Minigame",
+  "description": "FlappyRuk mit Bestenliste (weltweit), Tokenflügel, Musik.",
+  "version": "2.2.7",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Dimensionarium",
+      "flags": {}
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js",
+    "scripts/flappyruk.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json",
+      "flags": {}
+    },
+    {
+      "lang": "de",
+      "name": "Deutsch",
+      "path": "lang/de.json",
+      "flags": {}
+    }
+  ],
+  "readme": "README.md",
+  "license": "LICENSE",
+  "changelog": "Scores ohne aktiven GM werden als versteckte Pending-Nachrichten gespeichert und spaeter ins Leaderboard uebernommen.",
+  "flags": {},
+  "url": "https://github.com/TimRoesler/flappyruk",
+  "manifest": "https://github.com/TimRoesler/flappyruk/releases/latest/download/module.json",
+  "download": "https://github.com/TimRoesler/flappyruk/releases/download/v2.2.7/module.zip"
+}
